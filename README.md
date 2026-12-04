@@ -8,7 +8,7 @@ Docker images for PHP 8.2 to 8.6 apps: Apache (Debian, with a Symfony variant), 
 * Demo: https://labs.silarhi.fr/php
 * Demo (404): https://labs.silarhi.fr/php/notfound
 * Docker image: https://hub.docker.com/r/silarhi/php-apache
-* Same tags on GHCR, without Docker Hub's pull rate limits: `ghcr.io/silarhi/php-apache` (e.g. `ghcr.io/silarhi/php-apache:8.5-frankenphp-alpine`)
+* PHP 8.1 to 8.6 tags also on GHCR, without Docker Hub's pull rate limits: `ghcr.io/silarhi/php-apache` (e.g. `ghcr.io/silarhi/php-apache:8.5-frankenphp-alpine`)
 * Blog post: https://blog.silarhi.fr/image-docker-php-apache-parfaite/
 
 ## Available Images
@@ -50,7 +50,7 @@ Docker images for PHP 8.2 to 8.6 apps: Apache (Debian, with a Symfony variant), 
 
 ### Legacy Versions
 
-The 8.1 tags were last pushed on 2026-11-22, the older ones on 2024-12-19. They are not part of the CI matrix and are
+The 8.1 tags were last pushed on 2026-11-25, the older ones on 2024-12-19. They are not part of the CI matrix and are
 only rebuilt by hand with `make build-legacy`, so they no longer receive OS or PHP security updates.
 
 | PHP Version | Tag | Base OS | Web Server | Public Folder | Size | Usage |
