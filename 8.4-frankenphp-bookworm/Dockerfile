@@ -22,7 +22,7 @@ RUN apt-get update -qq && \
     apt-get clean && rm -rf /var/lib/apt/lists/* /var/log/*
 
 # PHP Extensions
-RUN install-php-extensions @composer opcache pdo_mysql
+RUN install-php-extensions @composer intl opcache pdo_mysql
 
 RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
 COPY --link conf/php.ini $PHP_INI_DIR/conf.d/app.ini

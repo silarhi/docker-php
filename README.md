@@ -74,12 +74,15 @@ only rebuilt by hand with `make build-legacy`, so they no longer receive OS or P
 
 ### Image Variants Explained
 
-- **Standard (`X.Y`)**: Production-ready images with Apache and common PHP extensions (opcache, pdo_mysql)
+- **Standard (`X.Y`)**: Production-ready images with Apache and common PHP extensions (intl, opcache, pdo_mysql;
+  the legacy images have no intl)
 - **CI (`X.Y-ci`)**: Lightweight Alpine-based images optimized for CI/CD pipelines
 - **Symfony (`X.Y-symfony`)**: Enhanced images with additional extensions for Symfony applications (intl, zip)
 - **FrankenPHP Alpine (`X.Y-frankenphp-alpine`)**: Alpine-based images using FrankenPHP server for modern PHP apps
 - **FrankenPHP Trixie (`X.Y-frankenphp-trixie`)**: Debian Trixie-based images using FrankenPHP server for modern PHP apps
 - **FrankenPHP Bookworm (`X.Y-frankenphp-bookworm`)**: Same on Debian Bookworm, kept for existing users: prefer the Trixie variant
+
+The FrankenPHP images carry the same extensions as the standard ones.
 
 ## Configuration
 
